@@ -43,6 +43,3 @@ This is a **Kotlin Multiplatform (KMP)** project that demonstrates networking us
 
 ### API Used
 The app fetches data from: `https://jsonplaceholder.typicode.com/users`
-
----
-Built with ❤️ using Kotlin Multiplatform.
